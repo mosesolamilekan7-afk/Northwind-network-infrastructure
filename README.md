@@ -47,6 +47,7 @@ Connectivity was tested using `ping` and `tracert` to verify compliance with sec
 | **Staff (PC2)** | Admin (`192.168.0.36`) | PERMITTED | 0% Packet Loss / 4/4 Replies | **PASS** |
 
 💡 Key Design Decisions & Scalability
+---
 📡 Server-Based DHCP vs. Router DHCP: Chosen to maintain centralized IP scope administration and scale efficiently as additional VLANs or subnets are added.
 
 🎯 Extended ACL vs. Standard ACL: Selected to filter traffic at the ingress point closer to the source, reducing unneeded traffic traversing the core router interface.
